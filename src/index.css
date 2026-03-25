@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.tinder-card {
+  box-shadow: 0 10px 30px -10px rgb(0 0 0 / 0.3);
+}
